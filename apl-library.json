@@ -1,0 +1,20 @@
+{
+  "name": "flask_compress",
+  "package": "Flask-Compress",
+  "version": "1.0.0",
+  "title": "مكتبة flask_compress — مكتبة flask_compress للغة APL للغة APL",
+  "description": "مكتبة flask_compress للغة APL. كلمات عربية للغة APL تلف حزمة flask_compress.",
+  "entry": "flask_compress_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "Flask-Compress"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flask_compress"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flask_compress"
+}
